@@ -1,0 +1,17 @@
+ACTIVITY 2
+
+1. Using man command, explain the following options:
+
+tree -a → Lists all files including hidden (. files).
+tree -d → Lists only directories.
+tree -u → Shows file/directory owner.
+tree -p → Shows file permissions.
+
+2. Explore the following commands:
+
+
+ifconfig    -- shows network interface configuration  
+ping        -- checks connectivity with a host  
+traceroute  -- shows path packets take to a host  
+nmap        -- scans for open ports/services on a network  
+mkdir       -- creates new directories
